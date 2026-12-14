@@ -1,0 +1,19 @@
+# Copy this file and change it for your library: djlib scan ... --rules my-rules.toml
+# Any rule left out keeps its default (see src/djlib/config.py).
+
+# Names in your own sets and mixes. These files are never treated as duplicates.
+self_made_terms = ["dj yourname", "year end mix"]
+
+# Text that marks your own edit of a song (for example an old DJ name in the artist tag).
+own_edit_terms = ["dj yourname edit"]
+
+# Folders whose copies are always kept, for example a clean-only folder for family events.
+keep_folders = ["kids party"]
+
+# Folders the scan does not enter. Keep the archive folder here.
+skip_dirs = ["_ARCHIVE", ".Trashes", ".Spotlight-V100", ".fseventsd", ".TemporaryItems"]
+
+# Length thresholds.
+mix_minutes = 15
+possible_mix_minutes = 9
+sound_max_seconds = 60

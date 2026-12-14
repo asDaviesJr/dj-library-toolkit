@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+build/
+dist/
+
+# Tool output: never commit a real library's data
+*.db
+*.db-journal
+*.jsonl
+*.csv
+report.md
+/demo/
+my-rules.toml
+*.xml
+
+# Audio: this repo holds no music
+*.mp3
+*.m4a
+*.flac
+*.wav
+*.aif
+*.aiff
+*.aac
+*.ogg
+
+# Secrets
+.env
+.env.*
+*.pem
+.DS_Store

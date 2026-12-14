@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dj-library-toolkit"
+version = "0.1.0"
+description = "Audit a DJ music library, find duplicate copies, and archive them with an undo log."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Addo Davies Jr." }]
+dependencies = ["mutagen>=1.47", "defusedxml>=0.7"]
+
+[project.scripts]
+djlib = "djlib.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=djlib --cov-report=term-missing --cov-fail-under=90"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S108"]
